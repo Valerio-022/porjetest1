@@ -1,0 +1,29 @@
+h1{
+    color: blue;
+}
+h2{
+    color:cyan;
+}
+h3{
+    color:aqua;
+}
+h4{
+    color:yellow;
+}
+.premierp{
+    color:blue;
+}
+.deuxiemep{
+    color:blueviolet;
+}
+span1{
+    color:beige;
+}
+span2{
+    color:greenyellow;
+}
+img{
+    width:200px ;
+    height:200px ;
+    border: radius 20px; ;
+}
